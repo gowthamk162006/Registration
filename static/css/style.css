@@ -1,0 +1,11 @@
+img{
+    width: 360px;
+    height: 360px;
+    box-shadow: 1px 1px 5px  red;
+    margin-top: 100px;
+    margin-left: 50px;
+}
+h1{
+    display: block;
+    text-align: center;
+}

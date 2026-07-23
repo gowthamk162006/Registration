@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fun</title>
+     {% load static %}
+    <link rel="stylesheet" href="{% static 'css/fun.css' %}">
+   
+</head>
+<body>
+    {% block content %}
+    <div class="div1">
+    <form action="result/" method="POST">
+        {% csrf_token %}
+       Username: <input id="name" type="text" name="name" required> <br>
+       Password: <input type="password" name="pass" required><br>
+       <input onclick="change()" id="pass" type="submit" value="Submit">
+    </form>
+    </div>
+
+    {% endblock %}
+
+</body>
+<script>
+    let name=document.getElementById('name')
+    let names=document.getElementById('name')
+    let pass= document.getElementById('pass')
+    let passw= document.getElementById('pass')
+    function change(){
+        if (name.value == ''){
+            names.style.borderColor="red"
+            alert('Enter the Username')
+        }
+        else if (pass.value == ''){
+            passw.style.color="red"
+            alert('Enter the Password')
+        }
+        else{
+            alert("login successful")
+        }
+    }
+
+</script>
+</html>

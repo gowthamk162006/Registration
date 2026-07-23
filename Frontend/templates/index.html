@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Project</title>
+</head>
+<body>
+    <h1 class="h1">Django Project</h1>
+    <img src="m.png" alt="unnamed">
+    <br>
+    <style>
+        p{
+            width: 312px;
+            border: 2px solid black;
+        }
+        img{
+            width: 420px;
+        }
+        .h1{
+            background-color: red;
+            
+        }
+        .h3{
+            display: flex;
+            margin-left: 10px;
+            background-color: rgb(25, 243, 90);
+            color: rgb(255, 41, 41);
+            padding: 10px;
+        }
+        .p{
+            border: none;
+            margin-left: 20px;
+            color: black;
+        }
+    </style>
+<h3 class="h3">
+    {% if name == 'arun' %}
+        <h1>welcome {{name}}</h1>
+
+    {% elif name in 'gowtham' %}
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis maiores harum corporis similique, rem non obcaecati? Et consequatur voluptas ullam. <b>This is {{name}}</b></p>
+    
+    {% else %}  
+        <h1>cannot find the name!</h1>
+    {% endif %}
+
+    <br>
+    <p class="p">
+    {% for i in emp_id %}{{name}}
+    <br>
+
+    {% endfor %}
+
+    </p>
+</h3>
+
+{{name}} : {{age}}
+{% for i in emp_id %}{{0}}
+
+{% endfor %}
+
+</body>
+</html>

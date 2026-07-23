@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Normal Page</title>
+    <style>
+        .center{
+            border: 1px solid black;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%,-50%);
+            padding: 20px;
+        }
+        input{
+            border: 1px solid black;
+            border-radius: 4px;
+            height: 20px;
+        }
+        th,td{
+            padding: 5px;
+        }
+        .sub{
+            width: 80px;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <br>
+
+    <form action="payaluga/" method="POST"  autocomplete="off">
+        {% csrf_token %}
+        <table class="center" >
+                <th colspan="2"><h1>Registeration</h1></th>
+            </tr>
+            <tr>
+                <th>Username</th>
+                <td><input id="username" required type="text"  name="name"></td>
+            </tr>
+            <tr>
+                <th>Password</th>
+                <td><input id="password" required type="password"  name="pass"></td>
+            </tr>
+            <tr>
+                <th>Address</th>
+                <td><input id="add" required type="text" name="add"></td>
+            </tr> 
+            
+            <tr>
+                <th>E-Mail</th>
+                <td><input id="email" required  type="email" name="mail"></td>
+            </tr>
+            <tr>
+                <th colspan="2"><input onclick="color()" class="sub" type="submit" value="Submit"></th>
+            </tr> 
+        </table>
+    </form>
+
+
+       <script>
+        let name = document.getElementById('username')
+        let pass = document.getElementById('password')
+        let add = document.getElementById('add')
+        let email = document.getElementById('email')
+
+        
+
+        function color()
+        { 
+
+            if (name.value == ''){
+                alert('Username is Required')
+            }
+            else if (pass.value  == ''){
+                alert('Password is Required')
+            }
+            else if (add.value  == ''){
+                alert('Address is Required')
+            }
+            else if (email.value  == ''){
+                alert('Email is Required')
+            }
+            else{
+                alert('Login suessfully')
+            }
+
+        }
+
+    </script>
+
+
+
+
+</body>
+
+</html>
